@@ -5,6 +5,6 @@
 </div>
 
 <div>
-  <H2 align="center"><a href="http://noobcoder-and-maker.gq" target="_blank">Here's a blog about the project on my Wordpress website</a>. 
+  <H2 align="center"><a href="https://noobcoderandmaker.wordpress.com/projects/camjam-edukit-3-inspired-robot/" target="_blank">Here's a blog about the project on my Wordpress website</a>. 
   </H2>
 </div>
